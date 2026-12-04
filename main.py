@@ -389,8 +389,7 @@ set_website_title("Horse Anatomy Study Tool")
 set_website_framed(False)
 set_site_information(
     author="Emma Monaghan",
-    description= "An educational website for studying horse anatomy and common injuries. The website uses a text-based study list. 
-    It identifies body-part categories and quizzes users on common injuries or conditions.",
+    description="An educational website for studying horse anatomy and common injuries using study lists and quizzes",
     planning=[
         "https://docs.google.com/document/d/1Hln9Y_dc72L-kWGmPGMWgR8OamhDgnLrcNd9X35dodw/edit?tab=t.0#heading=h.1xxqmmg350hh",
         "https://docs.google.com/document/d/13oeH-yJY3MmYvZ3rfvoMzKwgUR7oQAdjZdSUouiGYfs/edit?tab=t.0#heading=h.1xxqmmg350hh",
