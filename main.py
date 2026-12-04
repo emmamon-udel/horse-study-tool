@@ -120,8 +120,8 @@ def study(state: State) -> Page:
     return Page(state, [
         Header("Study a Body Part"),
         "Enter a body-part name from the study list.",
-        "/n Examples: Coffin bone, Femur, Gluteal muscle, Hoof, Heart, Lungs",
-        "/n Body-part name:",
+        "\n Examples: Coffin bone, Femur, Gluteal muscle, Hoof, Heart, Lungs",
+        "\n Body-part name:",
         TextBox("part_name"),
         Button("Search", "identify_part"),
         Button("Home", "index"),
