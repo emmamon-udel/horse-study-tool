@@ -107,7 +107,7 @@ def index(state: State) -> Page:
         "Learn horse anatomy by practicing recall.",
         "Search for a horse body part, learn its category, and then "
         "answer a question about a common injury.",
-        "Current score: " + str(state.score),
+        "\n Current score: " + str(state.score),
         Button("Start studying", "study"),
         Button("Review studied parts", "review"),
         Button("Reset progress", "reset")
@@ -392,6 +392,13 @@ set_site_information(
     description="An educational website for studying horse anatomy and common injuries using study lists and quizzes",
     sources=[],
     planning=[],
-    links=["https://emmamon-udel.github.io/horse-study-tool/"]
+    links=[
+        "https://emmamon-udel.github.io/horse-study-tool/",
+        "https://docs.google.com/document/d/1Hln9Y_dc72L-kWGmPGMWgR8OamhDgnLrcNd9X35dodw/edit?tab=t.0#heading=h.1xxqmmg350hh",
+        "https://docs.google.com/document/d/13oeH-yJY3MmYvZ3rfvoMzKwgUR7oQAdjZdSUouiGYfs/edit?tab=t.0#heading=h.1xxqmmg350hh",
+        "https://docs.google.com/document/d/1VVBfKgbAnuKEXF6eNO_fxUdhIbh3bTLrpv-Vt0QJPHo/edit?tab=t.0#heading=h.1xxqmmg350hh",
+        "https://docs.google.com/document/d/1SrRPqrfP7OpDL3PVxKJ54O22WJgbPWRJGFK513vGtks/edit?tab=t.0#heading=h.1xxqmmg350hh",
+        "https://docs.google.com/document/d/1jxo_foE0yj9uxcs5mZdOAuserkbUoIW0-R5x5IRSzxc/edit?tab=t.0"
+    ]
 )
 start_server(make_starting_state())
