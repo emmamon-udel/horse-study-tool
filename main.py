@@ -390,6 +390,7 @@ set_website_framed(False)
 set_site_information(
     author="Emma Monaghan",
     description="An educational website for studying horse anatomy and common injuries using study lists and quizzes",
+    sources=[],
     planning=[],
     links=["https://emmamon-udel.github.io/horse-study-tool/"]
 )
