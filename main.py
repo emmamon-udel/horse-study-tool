@@ -170,8 +170,8 @@ def part_details(state: State, part_name: str) -> Page:
     return Page(state, [
         Header("Body Part Details"),
         "Body part: " + part.name,
-        "Category: " + part.category,
-        "This page identifies the category of the body part. ",
+        "\n Category: " + part.category,
+        "\n This page identifies the category of the body part. ",
         Button(
             "Take the injury quiz",
             "injury_quiz",
@@ -197,7 +197,7 @@ def injury_quiz(state: State, part_name: str) -> Page:
     return Page(state, [
         Header("Injury Quiz"),
         "Body part: " + part.name,
-        "Name one common injury or condition associated with this part.",
+        "\n Name one common injury or condition associated with this part.",
         TextBox("answer"),
         Button(
             "Check answer",
@@ -245,7 +245,7 @@ def results(state: State) -> Page:
     return Page(state, [
         Header("Quiz Results"),
         state.feedback,
-        "Current score: " + str(state.score),
+        "\n Current score: " + str(state.score),
         Button(
             "Study this body part again",
             "part_details",
