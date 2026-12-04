@@ -398,7 +398,8 @@ set_site_information(
         "https://docs.google.com/document/d/13oeH-yJY3MmYvZ3rfvoMzKwgUR7oQAdjZdSUouiGYfs/edit?tab=t.0#heading=h.1xxqmmg350hh",
         "https://docs.google.com/document/d/1VVBfKgbAnuKEXF6eNO_fxUdhIbh3bTLrpv-Vt0QJPHo/edit?tab=t.0#heading=h.1xxqmmg350hh",
         "https://docs.google.com/document/d/1SrRPqrfP7OpDL3PVxKJ54O22WJgbPWRJGFK513vGtks/edit?tab=t.0#heading=h.1xxqmmg350hh",
-        "https://docs.google.com/document/d/1jxo_foE0yj9uxcs5mZdOAuserkbUoIW0-R5x5IRSzxc/edit?tab=t.0"
+        "https://docs.google.com/document/d/1jxo_foE0yj9uxcs5mZdOAuserkbUoIW0-R5x5IRSzxc/edit?tab=t.0",
+        "https://drive.google.com/file/d/1jxjm7upl3U1wtjAhzaYEkDb6ijPKZzRh/view?usp=sharing"
     ]
 )
 start_server(make_starting_state())
