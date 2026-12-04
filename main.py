@@ -390,12 +390,11 @@ set_website_framed(False)
 set_site_information(
     author="Emma Monaghan",
     description="An educational website for studying horse anatomy and common injuries using study lists and quizzes",
-    planning=[
+    planning=[],
+    links=["https://emmamon-udel.github.io/horse-study-tool/",
         "https://docs.google.com/document/d/1Hln9Y_dc72L-kWGmPGMWgR8OamhDgnLrcNd9X35dodw/edit?tab=t.0#heading=h.1xxqmmg350hh",
         "https://docs.google.com/document/d/13oeH-yJY3MmYvZ3rfvoMzKwgUR7oQAdjZdSUouiGYfs/edit?tab=t.0#heading=h.1xxqmmg350hh",
         "https://docs.google.com/document/d/1VVBfKgbAnuKEXF6eNO_fxUdhIbh3bTLrpv-Vt0QJPHo/edit?tab=t.0#heading=h.1xxqmmg350hh",
-        "https://docs.google.com/document/d/1SrRPqrfP7OpDL3PVxKJ54O22WJgbPWRJGFK513vGtks/edit?tab=t.0#heading=h.1xxqmmg350hh"
-    ],
-    links=["https://emmamon-udel.github.io/horse-study-tool/"]
+        "https://docs.google.com/document/d/1SrRPqrfP7OpDL3PVxKJ54O22WJgbPWRJGFK513vGtks/edit?tab=t.0#heading=h.1xxqmmg350hh"]
 )
 start_server(make_starting_state())
