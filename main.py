@@ -3,6 +3,7 @@ from dataclasses import dataclass
 from typing import Optional
 from drafter import *
 
+set_website_style("latex")
 
 @dataclass
 class BodyPart:
@@ -119,8 +120,8 @@ def study(state: State) -> Page:
     return Page(state, [
         Header("Study a Body Part"),
         "Enter a body-part name from the study list.",
-        "Examples: Coffin bone, Femur, Gluteal muscle, Hoof, Heart, Lungs",
-        "Body-part name:",
+        "/n Examples: Coffin bone, Femur, Gluteal muscle, Hoof, Heart, Lungs",
+        "/n Body-part name:",
         TextBox("part_name"),
         Button("Search", "identify_part"),
         Button("Home", "index"),
@@ -390,9 +391,11 @@ set_site_information(
         "The website uses a text-based study list. It identifies body-part "
         "categories and quizzes users on common injuries or conditions."
     ),
-    "Upload your Final Project 0 and Final Project 1 worksheets "
-    "to this repository.",
-    ["Replace this with your public GitHub repository URL"]
+    ["https://docs.google.com/document/d/1Hln9Y_dc72L-kWGmPGMWgR8OamhDgnLrcNd9X35dodw/edit?tab=t.0#heading=h.1xxqmmg350hh",
+    "https://docs.google.com/document/d/13oeH-yJY3MmYvZ3rfvoMzKwgUR7oQAdjZdSUouiGYfs/edit?tab=t.0#heading=h.1xxqmmg350hh",
+    "https://docs.google.com/document/d/1VVBfKgbAnuKEXF6eNO_fxUdhIbh3bTLrpv-Vt0QJPHo/edit?tab=t.0#heading=h.1xxqmmg350hh",
+    "https://docs.google.com/document/d/1SrRPqrfP7OpDL3PVxKJ54O22WJgbPWRJGFK513vGtks/edit?tab=t.0#heading=h.1xxqmmg350hh"]
+    ["https://emmamon-udel.github.io/horse-study-tool/"]
 )
 set_website_title("Horse Anatomy Study Tool")
 
