@@ -384,18 +384,22 @@ def run_tests() -> None:
 # Run tests before starting the website.
 run_tests()
 
+hide_debug_information()
+set_website_title("Horse Anatomy Study Tool")
+set_website_framed(False)
 set_site_information(
-    "Emma Monaghan",
-    "An educational website for studying horse anatomy and common injuries.",
+    author="Emma Monaghan",
+    description="An educational website for studying horse anatomy and common injuries.",
     (
         "The website uses a text-based study list. It identifies body-part "
         "categories and quizzes users on common injuries or conditions."
     ),
-    ["https://docs.google.com/document/d/1Hln9Y_dc72L-kWGmPGMWgR8OamhDgnLrcNd9X35dodw/edit?tab=t.0#heading=h.1xxqmmg350hh",
-    "https://docs.google.com/document/d/13oeH-yJY3MmYvZ3rfvoMzKwgUR7oQAdjZdSUouiGYfs/edit?tab=t.0#heading=h.1xxqmmg350hh",
-    "https://docs.google.com/document/d/1VVBfKgbAnuKEXF6eNO_fxUdhIbh3bTLrpv-Vt0QJPHo/edit?tab=t.0#heading=h.1xxqmmg350hh",
-    "https://docs.google.com/document/d/1SrRPqrfP7OpDL3PVxKJ54O22WJgbPWRJGFK513vGtks/edit?tab=t.0#heading=h.1xxqmmg350hh"]
-    ["https://emmamon-udel.github.io/horse-study-tool/"]
+    planning=[
+        "https://docs.google.com/document/d/1Hln9Y_dc72L-kWGmPGMWgR8OamhDgnLrcNd9X35dodw/edit?tab=t.0#heading=h.1xxqmmg350hh",
+        "https://docs.google.com/document/d/13oeH-yJY3MmYvZ3rfvoMzKwgUR7oQAdjZdSUouiGYfs/edit?tab=t.0#heading=h.1xxqmmg350hh",
+        "https://docs.google.com/document/d/1VVBfKgbAnuKEXF6eNO_fxUdhIbh3bTLrpv-Vt0QJPHo/edit?tab=t.0#heading=h.1xxqmmg350hh",
+        "https://docs.google.com/document/d/1SrRPqrfP7OpDL3PVxKJ54O22WJgbPWRJGFK513vGtks/edit?tab=t.0#heading=h.1xxqmmg350hh"]
+    links=["https://emmamon-udel.github.io/horse-study-tool/"]
 )
 set_website_title("Horse Anatomy Study Tool")
 
